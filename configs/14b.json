@@ -1,0 +1,56 @@
+{
+  "model_name": "Wan2.1-T2V-14B",
+  "generator": {
+    "model_name": "Wan2.1-T2V-14B",
+    "self_attn_impl": "hybrid_ttt_mlp",
+    "base_checkpoint": "",
+    "init_checkpoint": "",
+    "allow_legacy_ttt_query_init": false,
+    "allow_temporal_ablation_init": false,
+    "model_kwargs": {
+      "ttt_query_conditioning": true,
+      "ttt_camera_mode": "none",
+      "ttt_reconstruction_key": "pre_camera",
+      "softmax_history_camera": false,
+      "softmax_history_frames": 6,
+      "ttt_fusion_mode": "additive",
+      "ttt_query_gate_init": 0.1,
+      "ttt_norm_eps": 1e-08,
+      "ttt_history_ratio": 1.0,
+      "ttt_output_gate_init": 0.1,
+      "ttt_output_gate_floor": 0.05,
+      "ttt_base_lr": 1.0,
+      "ttt_update_granularity": "frame",
+      "ttt_mini_batch_size": 16,
+      "ttt_scan_checkpoint_group_size": 4,
+      "ttt_backward_enabled": true,
+      "ttt_backward_gate_init": 0.0,
+      "ttt_k_conv_enabled": true,
+      "temporal_ffn_enabled": false,
+      "ttt_q_rope_mode": 1,
+      "use_ref_target_type_embedding": false,
+      "softmax_every_n": 4,
+      "attention_variant": "hybrid",
+      "ttt_memory_enabled": true,
+      "retrieval_enabled": true
+    },
+    "retrieval": {
+      "strategy": "frame_greedy_1p5",
+      "min_overlap": 0.5,
+      "near": 0.1,
+      "far": 8.0,
+      "samples": 4096,
+      "overlap_tie_tolerance": 0.01
+    }
+  },
+  "denoising_step_list": [
+    1000,
+    750,
+    500,
+    250
+  ],
+  "timestep_shift": 5.0,
+  "width": 832,
+  "height": 480,
+  "num_frame_per_block": 3
+}

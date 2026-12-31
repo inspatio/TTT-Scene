@@ -1,0 +1,11 @@
+display_name: Wood panel studio
+free_camera: true
+lookat:
+- 0.08832108090500373
+- 0.0363464990636068
+- 0.6127691268920898
+move_speed: 0.13
+rot_speed: 42
+sector_angle: 360
+sector_radius: 0.6
+view_cone_angle: 180.0

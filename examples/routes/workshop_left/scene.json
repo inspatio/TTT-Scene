@@ -1,0 +1,10 @@
+{
+  "source": "workshop",
+  "seeds": {
+    "A": 2026,
+    "B": 123,
+    "C": 123
+  },
+  "prefer_exact_revisit": false,
+  "initial_budget": 5
+}

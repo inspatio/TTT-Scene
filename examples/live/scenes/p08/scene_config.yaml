@@ -1,0 +1,11 @@
+display_name: Toy workshop
+free_camera: true
+lookat:
+- -0.10492019694170213
+- -0.004522428333514488
+- 0.5418523538273128
+move_speed: 0.0715
+rot_speed: 42
+sector_angle: 360
+sector_radius: 0.406
+view_cone_angle: 180.0

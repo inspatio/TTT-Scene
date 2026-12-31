@@ -1,0 +1,10 @@
+{
+  "source": "r324",
+  "seeds": {
+    "A": 2026,
+    "B": 2026,
+    "C": 2026
+  },
+  "prefer_exact_revisit": true,
+  "initial_budget": 1
+}

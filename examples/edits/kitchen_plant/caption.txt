@@ -1,0 +1,1 @@
+A continuous camera move through the scene shown in the reference. Preserve the subjects, their appearance, and the environment. Natural motion, stable geometry, consistent lighting, and detailed background.

@@ -1,0 +1,11 @@
+display_name: Green room
+free_camera: true
+lookat:
+- -0.06781323253926762
+- 0.0033920032438354126
+- 0.7306566238257725
+move_speed: 0.045
+rot_speed: 42
+sector_angle: 360
+sector_radius: 0.548
+view_cone_angle: 180.0

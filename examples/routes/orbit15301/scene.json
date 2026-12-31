@@ -1,0 +1,11 @@
+{
+  "source": "chapel",
+  "seeds": {
+    "A": 42,
+    "B": 42,
+    "C": 42
+  },
+  "prefer_exact_revisit": false,
+  "initial_budget": 1,
+  "native_donor": true
+}

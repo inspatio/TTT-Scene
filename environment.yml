@@ -1,0 +1,14 @@
+name: ttt_scene
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - uv
+  - setuptools>=68,<81
+  - wheel
+  - ninja
+  - cuda-nvcc=12.6
+  - cuda-cudart-dev=12.6
+  - ffmpeg=*=gpl_*

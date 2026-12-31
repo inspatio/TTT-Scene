@@ -1,0 +1,44 @@
+{
+  "model": "14B",
+  "license": "Apache-2.0 for contributor-owned trained generator; auxiliary models retain upstream terms",
+  "parameters": 18767153424,
+  "identity": {
+    "model": "14B",
+    "sha256": "00c303c5d5b747d91bf4400353967c5596420dd775e890eeae0785bba4644e34",
+    "bytes": 75068922400
+  },
+  "architecture": {
+    "_class_name": "WanModel",
+    "_diffusers_version": "0.30.0",
+    "dim": 5120,
+    "eps": 1e-06,
+    "ffn_dim": 13824,
+    "freq_dim": 256,
+    "in_dim": 16,
+    "model_type": "t2v",
+    "num_heads": 40,
+    "num_layers": 40,
+    "out_dim": 16,
+    "text_len": 512
+  },
+  "training_code_included": false,
+  "input": "Offline examples use the bundled reference image or video, caption, target camera trajectory and precomputed warped views. The live demo uses VGGT-Omega for geometry estimation.",
+  "output": "832x480 camera-controlled generated video; persistent TTT plus causal history retrieval",
+  "sampling_steps": [
+    1000.0,
+    937.5,
+    833.3333129882812,
+    625.0
+  ],
+  "reproduction_backend": "native single GPU, FP32 TTT reference math, Wan VAE decoder",
+  "accelerated_backend": "eight GPUs jointly execute one sample, compiled sequence parallelism, optimized FP32-state recurrent math, optional TAE decoder",
+  "publication": {
+    "repository": "https://github.com/inspatio/TTT-Scene",
+    "weights_url": "https://huggingface.co/inspatio/TTT-Scene"
+  },
+  "limitations": [
+    "Synthesis may hallucinate previously unseen geometry or motion.",
+    "The nominal model label names the backbone; persistent-memory layers add parameters.",
+    "Accelerated arithmetic and TAE decoding are separately validated choices and do not guarantee pixel identity with the original native Wan path."
+  ]
+}

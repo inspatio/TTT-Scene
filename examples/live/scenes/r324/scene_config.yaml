@@ -1,0 +1,11 @@
+display_name: Coffee table
+free_camera: true
+lookat:
+- -0.07834595441452691
+- 0.004685940683253092
+- 0.8216519951823223
+move_speed: 0.13
+rot_speed: 42
+sector_angle: 360
+sector_radius: 0.616
+view_cone_angle: 180.0

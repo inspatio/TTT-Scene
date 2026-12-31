@@ -1,0 +1,9 @@
+{
+  "id": "p08",
+  "name": "Toy workshop",
+  "frames": 1209,
+  "route_frames": 551,
+  "seed": 42,
+  "reference_encoder": "wan",
+  "use_source_depth": true
+}
