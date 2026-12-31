@@ -6,8 +6,6 @@
 
 ![First visits and revisits in a dynamic scene, followed by two users exploring from the same saved memory.](assets/teaser.png)
 
-TTT-Scene lets you explore beyond the frame of a reference image or video and revisit what the model generated. It combines a fixed-size test-time training (TTT) state with earlier frames selected by camera coverage. Save the state and frames once, then explore the same scene along different paths.
-
 <details>
 <summary>How scene memory works</summary>
 
